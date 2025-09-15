@@ -6,7 +6,7 @@
 }
 
 body {
-  background-color: greenyellow;
+  background-color: white;
   backdrop-filter: blur(10px);
   height: 60vw;
 }
@@ -117,4 +117,26 @@ body {
   .search button{
     width: 60pxpx;
   }
+}
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  transition: background 1s ease-in-out;
+}
+
+/* Background styles */
+body.clear {
+  background: linear-gradient(to bottom, #4facfe, #00f2fe);
+}
+body.clouds {
+  background: linear-gradient(to bottom, #bdc3c7, #2c3e50);
+}
+body.rain {
+  background: linear-gradient(to bottom, #373b44, #4286f4);
+}
+body.snow {
+  background: linear-gradient(to bottom, #83a4d4, #b6fbff);
+}
+body.night {
+  background: linear-gradient(to bottom, #141E30, #243B55);
 }
