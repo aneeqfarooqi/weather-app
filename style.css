@@ -1,130 +1,125 @@
 * {
   margin: 0;
   padding: 0;
-  font-family: "Popins", sans-serif;
+  font-family: "Poppins", sans-serif;
   box-sizing: border-box;
 }
 
 body {
-  background-color: white;
-  backdrop-filter: blur(10px);
-  height: 60vw;
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  transition: background 1s ease-in-out;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  background: #f0f0f0;
+  padding: 20px;
 }
 
+/* Card */
 .card {
-  width: 90%;
+  width: 100%;
   max-width: 470px;
   background: linear-gradient(135deg, #00feba, #5b548a);
   color: #fff;
-  margin: 100px auto 0;
+  margin: 50px auto 0;
   border-radius: 20px;
-  padding: 40px 35px;
+  padding: 30px 25px;
   text-align: center;
+  box-shadow: 0px 4px 12px rgba(0,0,0,0.2);
 }
 
+/* Search */
 .search {
   width: 100%;
   display: flex;
   align-items: center;
   justify-content: space-between;
+  gap: 10px;
 }
 
 .search input {
-  border: 0;
-  outline: 0;
+  flex: 1;
+  border: none;
+  outline: none;
   background: #ebfffc;
   color: #555;
-  padding: 10px 25px;
-  height: 60px;
+  padding: 10px 20px;
+  height: 55px;
   border-radius: 30px;
-  flex: 1;
-  margin-right: 16px;
-  font-size: 18px;
+  font-size: 16px;
 }
 
 .search button {
-  border: 0;
-  outline: 0;
+  border: none;
+  outline: none;
   background: #ebfffc;
   border-radius: 50%;
-  width: 60px;
-  height: 60px;
+  width: 55px;
+  height: 55px;
   cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 
 .search button img {
-  width: 16px;
+  width: 18px;
 }
 
+/* Weather Section */
 .weather-icon {
-  width: 170px;
-  margin-top: 30px;
+  width: 150px;
+  margin: 25px auto;
 }
 
 .weather h1 {
-  font-size: 80px;
+  font-size: 64px;
   font-weight: 500;
 }
 
 .weather h2 {
-  font-size: 45px;
+  font-size: 36px;
   font-weight: 400;
-  margin-top: -10px;
+  margin-top: -5px;
 }
 
 .details {
   display: flex;
-  align-items: center;
-  justify-content: center;
-  padding: 0 20px;
-  margin-top: 50px;
+  justify-content: space-between;
+  margin-top: 30px;
+  gap: 15px;
 }
 
 .col {
+  flex: 1;
   display: flex;
   align-items: center;
   text-align: left;
 }
 
 .col img {
-  width: 40px;
+  width: 35px;
   margin-right: 10px;
 }
 
 .humidity,
 .wind {
-  font-size: 20px;
-  margin-top: -6px;
+  font-size: 18px;
+  margin-top: -4px;
 }
 
-.weather {
-  display: none;
-}
-
+/* Error */
 .error {
   text-align: left;
-  margin-left: 10px;
   font-size: 14px;
-  margin-top: 10px;
+  margin: 10px 0;
   display: none;
-  color: red;
-}
-@media screen and (max-width: 460px) {
-  .search input{
-    margin-left: -27px;
-    margin-right: 11px;
-  }
-  .search button{
-    width: 60pxpx;
-  }
-}
-body {
-  margin: 0;
-  font-family: "Poppins", sans-serif;
-  transition: background 1s ease-in-out;
+  color: #ff4d4d;
 }
 
-/* Background styles */
+/* Background themes */
 body.clear {
   background: linear-gradient(to bottom, #4facfe, #00f2fe);
 }
@@ -139,4 +134,70 @@ body.snow {
 }
 body.night {
   background: linear-gradient(to bottom, #141E30, #243B55);
+}
+
+/* 🔹 Responsive Breakpoints */
+@media screen and (max-width: 600px) {
+  .card {
+    margin: 20px auto;
+    padding: 20px;
+  }
+
+  .search input {
+    font-size: 14px;
+    height: 50px;
+    padding: 8px 15px;
+  }
+
+  .search button {
+    width: 50px;
+    height: 50px;
+  }
+
+  .weather h1 {
+    font-size: 48px;
+  }
+
+  .weather h2 {
+    font-size: 28px;
+  }
+
+  .details {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .col {
+    justify-content: center;
+    margin-bottom: 15px;
+  }
+}
+
+@media screen and (max-width: 350px) {
+  .search {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .search input {
+    width: 100%;
+    margin: 0;
+  }
+
+  .search button {
+    width: 45px;
+    height: 45px;
+  }
+
+  .weather h1 {
+    font-size: 40px;
+  }
+
+  .weather h2 {
+    font-size: 24px;
+  }
+
+  .col img {
+    width: 28px;
+  }
 }
